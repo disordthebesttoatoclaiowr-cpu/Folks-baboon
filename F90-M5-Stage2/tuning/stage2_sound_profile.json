@@ -1,0 +1,53 @@
+{
+  "project": "F90 M5 Stage 2 Sound",
+  "game": "BeamNG.drive",
+  "vehicle": {
+    "model": "BMW F90 M5",
+    "years": "2018-2023",
+    "engine": "S63B44T4",
+    "configuration": "4.4L twin-turbo V8",
+    "cylinderCount": 8
+  },
+  "status": "template_only",
+  "important": "This is a tuning worksheet, not a drop-in JBeam file. Replace sampleName values only after checking the installed vehicle mod and available BeamNG sound samples.",
+  "soundConfig": {
+    "sampleName": "SELECT_MATCHING_V8_ENGINE_SAMPLE",
+    "fundamentalFrequencyCylinderCount": 8,
+    "mainGain": -9,
+    "onLoadGain": 1.0,
+    "offLoadGain": 0.4,
+    "maxLoadMix": 0.75,
+    "minLoadMix": 0.0,
+    "intakeMuffling": 0.7,
+    "eqFundamentalGain": 0.0,
+    "eqLowFreq": 140,
+    "eqLowGain": 1.0,
+    "eqLowWidth": 0.8,
+    "eqHighFreq": 5200,
+    "eqHighGain": 0.5,
+    "eqHighWidth": 0.7
+  },
+  "soundConfigExhaust": {
+    "sampleName": "SELECT_MATCHING_V8_EXHAUST_SAMPLE",
+    "fundamentalFrequencyCylinderCount": 8,
+    "mainGain": 1,
+    "onLoadGain": 1.0,
+    "offLoadGain": 0.45,
+    "maxLoadMix": 0.8,
+    "minLoadMix": 0.0,
+    "eqFundamentalGain": -1.0,
+    "eqLowFreq": 125,
+    "eqLowGain": 0.5,
+    "eqLowWidth": 0.8,
+    "eqHighFreq": 4800,
+    "eqHighGain": 0.0,
+    "eqHighWidth": 0.7
+  },
+  "tuning_notes": [
+    "The sampleName entries are deliberate placeholders; they are not valid sample identifiers.",
+    "Treat gain and EQ values as first-pass targets only. Rebalance with the BeamNG World Editor Engine Audio Debug tool.",
+    "Keep the exhaust layer distinct from the quieter engine/mechanical layer.",
+    "Test idle, light throttle, full load, lift-off, shifts, hood camera, cabin camera, and exterior camera.",
+    "Add or tune turbo and afterfire events only when the F90 vehicle mod exposes the corresponding supported sound definitions."
+  ]
+}
